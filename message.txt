@@ -1,4 +1,2 @@
-
 Change from main
-Message from main branch
-Message from feature branch
+Change from feature branch
